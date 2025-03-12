@@ -1,8 +1,8 @@
 # KTB2 [9팀]9독좋아요 🦘WaraB
 
-🛫 **프로젝트 기간** : 2025.02.17 - 2025.05.03 
+⏰ **프로젝트 기간** : 2025.02.17 - 2025.05.03 
 
-🛫 **와라비 서비스 바로가기** : 2025.02.17 - 2025.05.03 
+🔗 **와라비 서비스 바로가기** : 
 
 ## 🦘 소개
 - [서비스 소개](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/서비스-소개)
@@ -26,20 +26,16 @@
 1. 
 
 ## 🦘 기능
-- [이미지 편집](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/이미지-편집)
-- [채팅](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/채팅)
-- [무한 스크롤](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/무한-스크롤)
-- [태그 검색 (최근 검색 기록)](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/태그-검색)
-- [유효성 검사](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/유효성-검사)
-- [반응형](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/반응형)
+- [할인게임조회](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/할인게임조회)
+- [검색 및 필터링](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/검색-및-필터링)
+- [게임 상세](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/게임-상세)
+- [디스코드 서버 연결](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/디스코드-서버-연결)
+- [관련 동영상](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/관련-동영상)
 
 ## 🦘 모듈화
 - [커스텀 모달](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/커스텀-모달)
 - [버튼](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/버튼)
-- [슬라이드](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/슬라이드)
-- [인풋](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/인풋)
-- [태그 등록](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/태그-등록)
-- [axios 인스턴스](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/axios-인스턴스)
+- [토스트메시지](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/토스트메시지)
 
 ## 🦘 소감
 - [프로젝트 후기](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/프로젝트-후기)
@@ -54,9 +50,9 @@
 
 
 ## 🚀 기술 스택
-- **Frontend** : 
-- **Backend** : 
-- **Deployment** : 
+- **Frontend** : TypeScript, React, TailwindCSS
+- **Backend** : Redis, PostgresSQL
+- **Deployment** : Krampoline, AWS RDS
 
 ## 🎨 UI/UX
 - 사용성이 높은 UI 구성
