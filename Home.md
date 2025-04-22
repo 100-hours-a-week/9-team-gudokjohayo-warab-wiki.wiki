@@ -66,7 +66,6 @@
 ## 🦘 모듈화
 - [헤더](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/헤더)
 - [커스텀 모달](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/커스텀-모달)
-- [버튼](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/버튼)
 - [토스트메시지](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/토스트메시지)
 - [axios 인스턴스](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/axios-인스턴스)
 
