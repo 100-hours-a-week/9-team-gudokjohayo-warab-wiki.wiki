@@ -2,7 +2,7 @@
 
 ⏰ **프로젝트 기간** : 2025.02.17 - 2025.05.03 
 
-🔗 **와라비 서비스 바로가기** : 
+🔗 **와라비 서비스 바로가기** : [Wara :B](https://warab.store/)
 
 ## 🦘 소개
 - [서비스 소개](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/서비스-소개)
