@@ -1,8 +1,42 @@
-# KTB2 [9팀]9독좋아요 🦘WaraB
+# 카카오 테크 부트캠프 [9팀]9독좋아요 🦘Wara :B
 
 ⏰ **프로젝트 기간** : 2025.02.17 - 2025.05.03 
 
 🔗 **와라비 서비스 바로가기** : [Wara :B](https://warab.store/)
+
+
+# 서비스 소개
+**Wara :B**는 한국 게이머를 위한 올인원 게임 정보 플랫폼입니다.  
+실시간 할인 정보, 개인화 추천, 가격 히스토리, 디스코드 기반 파티 매칭 등 다양한 기능을 제공하며, 게임 구매와 소통을 더욱 편리하게 만들어줍니다.
+
+## 🔧 주요 기능
+- **게임 할인 정보 실시간 제공**
+- **사용자 선호 기반 게임 추천**
+- **게임 상세 정보 및 가격 이력 조회**
+- **고급 검색 및 필터 기능**
+- **디스코드 댓글/서버 연동 기반 파티 매칭**
+- **게임 관련 유튜브 영상 제공**
+
+
+## 🚀 기술 스택
+- **Frontend**  
+  - TypeScript  
+  - React  
+  - Tailwind CSS  
+- **Backend**  
+  - Spring Boot  
+  - PostgreSQL  
+  - Redis  
+- **Infrastructure & Deployment**  
+  - AWS EC2, RDS, EKS  
+  - Docker  
+  - GitHub Actions (CI/CD)  
+  - AWS S3, CloudFront, Route 53
+
+
+## 🎨 UI/UX
+- 사용성이 높은 UI 구성
+- 직관적인 디자인과 깔끔한 인터페이스
 
 ## 🦘 소개
 - [서비스 소개](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/서비스-소개)
@@ -22,9 +56,6 @@
 - [개발 주요 일정](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/개발-주요-일정)
 - [개발 타임라인](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/개발-타임라인)
 
-## 🦘 트러블슈팅
-1. 
-
 ## 🦘 기능
 - [할인게임조회](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/할인게임조회)
 - [검색 및 필터링](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/검색-및-필터링)
@@ -40,22 +71,7 @@
 ## 🦘 소감
 - [프로젝트 후기](https://github.com/100-hours-a-week/9-team-gudokjohayo-warab-wiki/wiki/프로젝트-후기)
 
-🎯 추가 작성할 내용
+---
 
-
-# 서비스 소개
-
-
-## 🎯 주요 기능
-
-
-## 🚀 기술 스택
-- **Frontend** : TypeScript, React, TailwindCSS
-- **Backend** : Redis, PostgresSQL
-- **Deployment** : Krampoline, AWS RDS
-
-## 🎨 UI/UX
-- 사용성이 높은 UI 구성
-- 직관적인 디자인과 깔끔한 인터페이스
 
 
