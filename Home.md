@@ -30,7 +30,7 @@
 - **Infrastructure & Deployment**  
   - AWS EC2, RDS, EKS  
   - Docker  
-  - GitHub Actions (CI/CD)  
+  - GitHub Actions, Argo CD (CI/CD)  
   - AWS S3, CloudFront, Route 53
 
 
